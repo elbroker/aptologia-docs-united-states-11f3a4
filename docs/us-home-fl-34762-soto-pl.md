@@ -1,0 +1,11 @@
+# Soto Pl, The Villages, FL 34762: Homes & Values
+
+> 5 homes on Soto Pl, The Villages, FL 34762. Median assessed value: $241,725. Built between 2023 and 2023.
+
+## Highlights
+
+1. 5 homes on Soto Pl, The Villages, FL 34762. Median assessed value: $241,725. Built between 2023 and 2023.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/fl/34762/soto-pl](https://www.aptologia.com/us/home/fl/34762/soto-pl)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
