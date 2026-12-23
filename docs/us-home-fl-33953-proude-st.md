@@ -1,0 +1,11 @@
+# Proude St, Port Charlotte, FL 33953: Homes & Values
+
+> 7 homes on Proude St, Port Charlotte, FL 33953. Median assessed value: $426,168. Built between 1986 and 2017.
+
+## Data summary
+
+1. 7 homes on Proude St, Port Charlotte, FL 33953. Median assessed value: $426,168. Built between 1986 and 2017.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/fl/33953/proude-st](https://www.aptologia.com/us/home/fl/33953/proude-st)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

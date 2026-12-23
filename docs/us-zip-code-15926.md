@@ -1,0 +1,14 @@
+# 15926 ZIP Code: Central City, PA Map, Rent and Income
+
+> 15926 is a ZIP code in Central City, Somerset County, Pennsylvania. 2,602 people live there, with a typical household income of $62,019. The typical rent is…
+
+## At a glance
+
+1. How much is property tax in 15926? The median is $1,463 a year, or 1.38% of the value of a typical home. In Pennsylvania it is 1.30%.
+2. How big is ZIP code 15926? It covers about 32 square miles.
+3. What city is ZIP code 15926 in? 15926 is in Central City, Pennsylvania.
+4. What county is 15926 in? Most of it is in Somerset County, Pennsylvania.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-code/15926](https://www.aptologia.com/us/zip-code/15926)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
