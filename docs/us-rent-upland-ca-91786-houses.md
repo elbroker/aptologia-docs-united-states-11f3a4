@@ -1,0 +1,13 @@
+# 23 Houses for Rent in ZIP 91786 (Upland area) (from $1,033)
+
+> Houses for Rent in ZIP 91786 (Upland area): 23 listings, from $1,033. Median $3,450/mo. Prices in USD per month. Figures from active listings, without…
+
+## Data summary
+
+1. How many houses for rent in ZIP 91786 (Upland area) are there? 23 active listings as of December 18, 2026, without duplicates.
+2. How much do you need to earn to rent a house in ZIP 91786 (Upland area)? About $138,000 a year before taxes, so the median rent of $3,450 takes 30% of your income.
+3. What is the median rent of houses for rent in ZIP 91786 (Upland area)? There are 23 houses for rent in ZIP 91786 (Upland area) today. The median rent is $3,450 per month; 8 in 10 are between $1,450 and $5,090. Per sq ft: $2.43.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/upland-ca/91786/houses](https://www.aptologia.com/us/rent/upland-ca/91786/houses)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
